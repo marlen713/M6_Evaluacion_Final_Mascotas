@@ -1,0 +1,266 @@
+/* Reseteamos todos los estilos por defecto */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo del cuerpo de la pagina */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Contenedor principal */
+.contenedor {
+    max-width: 1000px;
+    margin: 10px auto;
+    padding: 20px;
+}
+
+/* Encabezado con logos */
+.encabezado {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* Logos */
+.logo {
+    width: 350px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 3rem;
+}
+
+/* Titulo principal */
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+/* Subtitulo */
+.subtitulo {
+    text-align: center;
+    margin-bottom: 0;
+    color: #7f8c8d;
+    font-style: italic;
+    font-size: 0.85rem;
+}
+
+/* ==============================
+   FILAS - Todas usan la misma cuadricula
+   ============================== */
+
+/* Todas las filas usan 3 columnas iguales */
+.fila {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+    width: 100%;
+}
+
+/* Fila con solo 1 caja (Ver todas) */
+.fila-1 {
+    grid-template-columns: 1fr;
+}
+
+/* Caja que ocupa 2 columnas (Registrar mascota) */
+.columna-2 {
+    grid-column: span 2;
+}
+
+/* ==============================
+   SECCIONES - Cada caja
+   ============================== */
+
+/* Cada caja */
+.seccion {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+/* Titulos */
+h2 {
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+    color: #34495e;
+}
+
+/* ==============================
+   FORMULARIOS EN LINEA
+   ============================== */
+
+/* Formulario inline - todo en una linea */
+.form-inline {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+/* Campos de texto */
+input[type="text"] {
+    flex: 1;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+/* ==============================
+   REGISTRAR MASCOTA - Titulo centrado
+   ============================== */
+
+.seccion-registrar h2 {
+    text-align: center;
+}
+
+.form-registrar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.inputs-fila {
+    display: flex;
+    gap: 6px;
+    width: 100%;
+}
+
+/* ==============================
+   BOTONES
+   ============================== */
+
+/* Botones generales */
+button {
+    padding: 6px 12px;
+    background-color: #2980b9;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+button:hover {
+    background-color: #1a6da0;
+}
+
+/* Boton de buscar */
+.btn-buscar {
+    background-color: #27ae60;
+}
+
+.btn-buscar:hover {
+    background-color: #1e8449;
+}
+
+/* Boton de eliminar */
+.btn-eliminar {
+    background-color: #c0392b;
+}
+
+.btn-eliminar:hover {
+    background-color: #a93226;
+}
+
+/* Boton de ver todas */
+.btn-ver-todas {
+    width: 100%;
+    background-color: #8e44ad;
+    padding: 10px;
+    font-size: 0.9rem;
+}
+
+.btn-ver-todas:hover {
+    background-color: #7d3c98;
+}
+
+/* Seccion del boton ver todas */
+.seccion-boton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ==============================
+   RESULTADOS
+   ============================== */
+
+/* Seccion de resultados */
+.resultado {
+    min-height: 50px;
+}
+
+/* Contador de resultados */
+.contador {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+}
+
+/* Grid de mascotas - dos columnas */
+.lista-mascotas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+/* Tarjeta de cada mascota */
+.tarjeta {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Nombre de la mascota */
+.tarjeta .nombre {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Datos de la mascota */
+.tarjeta .dato {
+    font-size: 0.8rem;
+    opacity: 0.9;
+    margin-bottom: 2px;
+}
+
+/* ID de la mascota */
+.tarjeta .id {
+    font-size: 0.7rem;
+    opacity: 0.7;
+    margin-top: 6px;
+}
+
+/* Mensaje de error */
+.error {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* Codigo formateado */
+pre {
+    background: #ecf0f1;
+    padding: 10px;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-size: 0.8rem;
+}

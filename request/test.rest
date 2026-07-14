@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:3000
+
+### GET - Obtener todas las mascotas
+GET {{baseUrl}}/mascotas
+
+### GET - Obtener mascota por nombre
+GET {{baseUrl}}/mascotas?nombre=Luna
+
+### GET - Obtener mascotas por RUT del dueño
+GET {{baseUrl}}/mascotas?rut=26514937-5
+
+### POST - Agregar una mascota nueva
+POST {{baseUrl}}/mascotas
+Content-Type: application/json
+
+{
+  "nombreMascota": "Max",
+  "rutDueño": "18765432-1"
+}
+
+### DELETE - Eliminar mascota por nombre
+DELETE {{baseUrl}}/mascotas?nombre=Max
+
+### DELETE - Eliminar todas las mascotas de un dueño por RUT
+DELETE {{baseUrl}}/mascotas?rut=18765432-1

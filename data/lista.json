@@ -1,0 +1,42 @@
+[
+  {
+    "id": 2,
+    "rutDueño": "12345678-9",
+    "nombreMascota": "Bobby"
+  },
+  {
+    "id": 3,
+    "rutDueño": "26514937-5",
+    "nombreMascota": "Toby"
+  },
+  {
+    "id": 4,
+    "rutDueño": "15678901-2",
+    "nombreMascota": "Michi"
+  },
+  {
+    "id": 5,
+    "rutDueño": "19876543-K",
+    "nombreMascota": "Roco"
+  },
+  {
+    "id": 6,
+    "rutDueño": "15678901-2",
+    "nombreMascota": "Canela"
+  },
+  {
+    "id": 7,
+    "rutDueño": "17654321-0",
+    "nombreMascota": "Nieve"
+  },
+  {
+    "id": 8,
+    "rutDueño": "19876543-K",
+    "nombreMascota": "Simba"
+  },
+  {
+    "id": 9,
+    "nombreMascota": "Buld",
+    "rutDueño": "26515184-3"
+  }
+]

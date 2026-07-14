@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Civil de Mascotas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="contenedor">
+        <div class="encabezado">
+            <img src="img/ministerioDeMascotas.png" alt="Ministerio de las Mascotas" class="logo">
+            <div>
+                <h1>Registro Civil de Mascotas</h1>
+                <p class="subtitulo">Ministerio de las Mascotas - Chile</p>
+            </div>
+            <img src="img/registroCivilDeMascotas.png" alt="Registro Civil de Mascotas" class="logo">
+        </div>
+
+        <!-- Fila 1: Registrar mascota (2 columnas) + Buscar por nombre (1 columna) -->
+        <div class="fila">
+            <div class="seccion seccion-registrar columna-2">
+                <h2>Registrar mascota</h2>
+                <form id="formAgregar" class="form-registrar">
+                    <div class="inputs-fila">
+                        <input type="text" id="nombreMascota" placeholder="Nombre" required>
+                        <input type="text" id="rutDueño" placeholder="RUT dueño" required>
+                    </div>
+                    <button type="submit">Agregar</button>
+                </form>
+            </div>
+
+            <div class="seccion">
+                <h2>Buscar por nombre</h2>
+                <form id="formBuscarNombre" class="form-inline">
+                    <input type="text" id="buscarNombre" placeholder="Nombre" required>
+                    <button type="submit" class="btn-buscar">Buscar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Fila 2: Buscar por RUT | Eliminar por nombre | Eliminar por RUT -->
+        <div class="fila">
+            <div class="seccion">
+                <h2>Buscar por RUT</h2>
+                <form id="formBuscarRut" class="form-inline">
+                    <input type="text" id="buscarRut" placeholder="RUT dueño" required>
+                    <button type="submit" class="btn-buscar">Buscar</button>
+                </form>
+            </div>
+
+            <div class="seccion">
+                <h2>Eliminar por nombre</h2>
+                <form id="formEliminarNombre" class="form-inline">
+                    <input type="text" id="eliminarNombre" placeholder="Nombre" required>
+                    <button type="submit" class="btn-eliminar">Eliminar</button>
+                </form>
+            </div>
+
+            <div class="seccion">
+                <h2>Eliminar por RUT</h2>
+                <form id="formEliminarRut" class="form-inline">
+                    <input type="text" id="eliminarRut" placeholder="RUT dueño" required>
+                    <button type="submit" class="btn-eliminar">Eliminar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Fila 3: Ver todas las mascotas -->
+        <div class="fila fila-1">
+            <div class="seccion seccion-boton">
+                <button id="btnVerTodas" class="btn-ver-todas">Ver todas las mascotas</button>
+            </div>
+        </div>
+
+        <!-- Zona de resultados -->
+        <div class="seccion resultado">
+            <h2>Resultado:</h2>
+            <div id="resultado"></div>
+        </div>
+    </div>
+
+    <!-- Cargamos axios desde CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <!-- Nuestro script principal -->
+    <script src="js/main.js"></script>
+</body>
+</html>
