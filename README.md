@@ -1,10 +1,27 @@
 # Registro Civil de Mascotas
 
+## Autor/a
+
+**Marlen** - [GitHub: @marlen713](https://github.com/marlen713)
+
+Repositorio: https://github.com/marlen713
+
+---
+
 ## Que es este proyecto?
 
 Este es un sistema de registro de mascotas para el **Ministerio de las Mascotas de Chile**. Permite guardar, buscar y eliminar mascotas junto con los datos de sus dueños (nombre y RUT).
 
 El proyecto esta hecho con **Node.js** y **Express** para el backend, y **HTML/CSS/JavaScript** con **Axios** para el frontend.
+
+---
+
+## Objetivos
+
+- Crear un servicio web en Node.js que responda a peticiones GET, POST y DELETE
+- Almacenar el nombre de la mascota y el RUT del dueño en un archivo JSON
+- Implementar un frontend funcional que consuma y alimente al servicio web mediante Axios
+- Implementar una capa de captura y manejo de errores adecuada
 
 ---
 
